@@ -1,0 +1,18 @@
+### GET request to example server
+GET http://localhost:8080/events
+
+###
+
+POST http://localhost:8080/events
+Content-Type: application/json
+
+{
+  "title": "event_test",
+  "description": "my test event",
+  "start_time": "2025-01-01T00:00:00Z",
+  "end_time": "2025-01-02T00:00:00Z"
+}
+
+###
+
+GET http://localhost:8080/events/b3443253-a57e-4c15-95c1-0fd678d89d5d
